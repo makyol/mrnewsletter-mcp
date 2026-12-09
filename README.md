@@ -1,4 +1,6 @@
-# MRNEWSLETTER MCP
+# Moved
+
+This MCP now lives in the MRNEWSLETTER repo, in the `mcp/` folder: https://github.com/makyol/mrnewsletter
 
 One tool, `flight_check`. Paste newsletter HTML and get the same report as [mrnewsletter.com/try](https://mrnewsletter.com/try): Gmail's 102KB clip limit, spam-trigger phrases, and whether the subject fits 40 characters on a phone.
 
